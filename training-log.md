@@ -7,6 +7,30 @@ Coach reviews each against the Plan tab in `index.html` (the source of truth) an
 
 ---
 
+## Post-Philly Recovery Week — November 23–29
+
+### Sat Nov 28 — 🚩 **"SANTA" 4.12 mi at 8:47/mi, first mile 8:04, HR up to 170. Six days after Philly, on a rest day. Recovery discipline flag, not an injury flag.**
+<!-- strava_id: 21154705340 -->
+- **Prescribed:** Rest · calf raises restart (recovery week, ≤7 mi total; the allowed runs were Fri easy 2–3 and Sun easy 3–4)
+- **Actual:** 4.12 mi · 36:11 moving (40:30 elapsed, ~4 min stopped) · 8:47/mi · 230 ft gain · 8:48 AM start
+- **Mile splits (pace · HR · elevation):** **1) 8:04 · 147 · +24 ft** · 2) 8:28 · 162 · −57 ft · 3) 8:42 · 164 · +1 ft · 4) 8:49 · 169 · +48 ft · 0.23) 9:05 · 170
+- **HR (avg/max):** 161 / 175 · **Relative Effort:** 113
+- **Coach notes:** Reading the name and the ~4 minutes stopped, this looks like a Santa-themed group run or race (my interpretation; no note on Strava). It's the second run this week faster than Philly race pace. HR averaged 161 and finished at 169–170, which is your race-day HR, six days after a marathon. The slowing splits (8:04 → 8:49) with HR rising the whole way show legs that aren't recovered yet. That's normal one week after a marathon. Running fast on them is the mistake. Thursday + Saturday = 7.28 mi, right at the week's cap, so the volume is fine. Pace and HR are the problem. No pain was reported, so this is a 🚩 for recovery discipline, not injury.
+- **Action:** Skip today's optional Sunday 3–4; you've used the week's mileage. Next week's rebuild is easy only: 9:20–9:45/mi, HR under ~150, no mile under 9:15. If a calf or anything else is sore after Saturday, tell me before Wednesday's run.
+- [View on Strava](https://www.strava.com/activities/21154705340)
+
+### Thu Nov 26 — ⚠️ **Thanksgiving 3.16 mi at 8:49/mi, HR 158. The plan said rest; miles 2–3 at 8:34–8:35 were faster than Philly pace.**
+<!-- strava_id: 21129981920 -->
+- **Prescribed:** Thanksgiving · rest (first allowed run was Fri easy 2–3, only if all feels normal)
+- **Actual:** 3.16 mi · 27:54 moving · 8:49/mi · 180 ft gain · 5:46 AM start
+- **Mile splits (pace · HR):** 1) 9:21 · 151 · **2) 8:34 · 162 · 3) 8:35 · 162** · 0.16) 8:36 · 162
+- **HR (avg/max):** 158 / 163 · **Relative Effort:** 76
+- **Coach notes:** Four days after Philly. One day early is no big deal; 3 miles is inside the week's budget. The pace is the issue: after a 9:21 opener it settled at 8:34–8:35, about 25 s/mi faster than your Philly average and ~45 s/mi faster than easy. HR 162 for two miles is a real effort, not a recovery jog.
+- **Action:** Post-marathon runs are 9:30+ and HR under ~150, even if the legs feel fine. Week 1 after a marathon, the legs feel better than they are.
+- [View on Strava](https://www.strava.com/activities/21129981920)
+
+---
+
 ## Philly Race Week — November 16–22
 
 ### Sun Nov 22 — 🏁 **Philadelphia Marathon. 3:59:20 on the watch: sub-4, no cramp, three weeks after NYC.**
