@@ -9,6 +9,16 @@ Coach reviews each against the Plan tab in `index.html` (the source of truth) an
 
 ## Post-Philly Recovery Week — November 23–29
 
+### Sun Nov 29 — ⚠️ **"Beautiful day! Legs felt a lil heavy." 8.14 mi at 9:21/mi, HR 144. The effort was right this time; the distance was double, and the week ends at 15.4 mi against a ≤7 cap.**
+<!-- strava_id: 21170568580 -->
+- **Prescribed:** Optional easy 3–4 mi (Saturday's log said to skip it, since the week was already at the ≤7 mi cap)
+- **Actual:** 8.14 mi · 1:16:06 moving (no stops) · 9:21/mi · 449 ft gain · 2:24 PM start
+- **Mile splits (pace · HR · elevation):** 1) 9:01 · 108 (HR still locking on) · −12 ft · 2) 9:16 · 148 · +46 ft · 3) 9:03 · 151 · −62 ft · 4) 9:26 · 151 · +24 ft · 5) 9:36 · 150 · −1 ft · 6) 9:59 · 148 · +36 ft · 7) 9:13 · 146 · −40 ft · 8) 9:20 · 146 · −6 ft · 0.14) 8:38 · 148
+- **HR (avg/max):** 144 / 165 · **Relative Effort:** 124
+- **Coach notes:** The title is your note, so I'm reading "legs felt a lil heavy" as fatigue, not pain. This is the run I asked for on Thursday and Saturday: 9:01–9:59 with HR sitting at 146–151 the whole way, no surging, no race. That part is right. The problem is size. The plan said 3–4 optional, and after Saturday, none. You ran 8.14, the biggest run since Philly, one week after the marathon. The week finishes at **15.4 mi on three runs against a ≤7 mi cap**, with two rest days used for running. Heavy legs after that is the expected result. No pain reported, so this is ⚠️ for volume, not a flag.
+- **Action:** This week's rebuild stands, and it's now more important: Wednesday 4, Thursday 3, Friday 4, Sunday 5, all 9:40–10:00 with HR under 150. If your legs still feel heavy Wednesday, run 3 instead of 4. No run gets longer than its plan number this week.
+- [View on Strava](https://www.strava.com/activities/21170568580)
+
 ### Sat Nov 28 — 🚩 **"SANTA" 4.12 mi at 8:47/mi, first mile 8:04, HR up to 170. Six days after Philly, on a rest day. Recovery discipline flag, not an injury flag.**
 <!-- strava_id: 21154705340 -->
 - **Prescribed:** Rest · calf raises restart (recovery week, ≤7 mi total; the allowed runs were Fri easy 2–3 and Sun easy 3–4)
