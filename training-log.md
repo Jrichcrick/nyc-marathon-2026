@@ -7,6 +7,18 @@ Coach reviews each against the Plan tab in `index.html` (the source of truth) an
 
 ---
 
+## Easy Rebuild — November 30–December 6
+
+### Wed Dec 2 — 🚩 **Easy 4 became 4.81 mi at 8:48/mi, closing at 8:28 and 8:20 with HR 161–167. Prescription was 9:40–10:00, HR ≤150. Fourth straight post-Philly run over the easy rule.**
+<!-- strava_id: 21201954646 -->
+- **Prescribed:** Easy 4 mi at 9:40–10:00, HR ≤150 + calf raises 2 × 15 (make it 3 if legs still heavy)
+- **Actual:** 4.81 mi · 42:20 moving (no stops) · 8:48/mi · 203 ft gain · 7:44 AM start
+- **Mile splits (pace · HR · elevation):** 1) 9:14 · 144 · −16 ft · 2) 9:08 · 154 · +54 ft · 3) 8:46 · 161 · −2 ft · 4) 8:28 · 161 · −35 ft · 0.81) 8:20 · 167
+- **HR (avg/max):** 157 / 171 · **Relative Effort:** 114
+- **Coach notes:** No note on Strava, so no pain reported. This was a progression run, not an easy run. Even mile 1 (9:14) was 26 s faster than the top of the band, and from mile 2 on HR never came back under 150. The last 1.8 miles at 8:20–8:28 with HR 161–167 is Philly race effort, ten days after Philly. Distance was 0.8 over the number, too. On its own one run like this doesn't matter. It's the fourth in a row: Thu 8:49 (rest day), Sat 8:47 (rest day), Sun 8.14 mi (double the distance), and now this. Relative Effort 114 for a "4-mile easy" is a workout-sized load. 🚩 for recovery discipline, not injury. Speeding up as you go is the same instinct that blows up New York at First Ave, and this block is where you train it out.
+- **Action:** Set a watch HR alert at 150 for Thu/Fri/Sun and obey it. Walk if needed. Thursday 3, Friday 4, Sunday 5, no mile under 9:40. If you can't hold 9:40+ under HR 150, run slower, not shorter.
+- [View on Strava](https://www.strava.com/activities/21201954646)
+
 ## Post-Philly Recovery Week — November 23–29
 
 ### Sun Nov 29 — ⚠️ **"Beautiful day! Legs felt a lil heavy." 8.14 mi at 9:21/mi, HR 144. The effort was right this time; the distance was double, and the week ends at 15.4 mi against a ≤7 cap.**
