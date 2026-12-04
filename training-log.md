@@ -9,6 +9,16 @@ Coach reviews each against the Plan tab in `index.html` (the source of truth) an
 
 ## Easy Rebuild — November 30–December 6
 
+### Fri Dec 4 — 🚩 **Easy 4 became 5.79 mi at 8:37/mi, HR 157, closing at 8:18 with HR 170. Band was 9:40–10:00, HR ≤150. Fifth straight post-Philly run over the easy rule, and the fastest of the five.**
+<!-- strava_id: 21225644224 -->
+- **Prescribed:** Easy 4 mi at 9:40–10:00, HR ≤150 (watch HR alert at 150 after Wednesday) + calf raises 2 × 15
+- **Actual:** 5.79 mi · 49:57 moving (no stops) · 8:37/mi · 223 ft gain · 7:07 AM start
+- **Mile splits (pace · HR · elevation):** 1) 8:41 · 141 · −16 ft · 2) 8:52 · 156 · +36 ft · 3) 8:38 · 155 · −33 ft · 4) 8:37 · 164 · +39 ft · 5) 8:35 · 161 · −47 ft · 0.79) 8:18 · 170
+- **HR (avg/max):** 157 / 176 · **Relative Effort:** 138
+- **Coach notes:** No note on Strava, so no pain reported. Every mile was a minute faster than the band, HR went over 150 in mile 2 and stayed there, and the last 0.8 was at 8:18 with HR 170 — faster than Philly pace, at Philly-finish HR. It was also 1.8 mi over the number. Relative Effort 138 is bigger than Sunday's 8-miler (124), so this was a workout, not an easy day. If the 150 alert was set, it went off for four miles and got overridden. No Thursday run came through the feed, so this week is 10.6 mi on two runs, both run as progressions. There's a useful read in mile 1: 8:41 at HR 141. Your aerobic engine is fine. Easy pace for you right now is probably nearer 9:00–9:15 than 9:40, but you only find that if HR is the limit, and it hasn't been once since Philly. 🚩 for recovery discipline, not injury. Each easy run that turns into a progression is practice for the First Ave surge.
+- **Action:** Sunday 5 mi is run on HR only: alert at 150, and when it buzzes you slow down or walk until it's back under. Ignore pace. Stop at 5.0. Because HR didn't stay ≤150 this week, next Wednesday's strides are off; it's a plain easy 4.
+- [View on Strava](https://www.strava.com/activities/21225644224)
+
 ### Wed Dec 2 — 🚩 **Easy 4 became 4.81 mi at 8:48/mi, closing at 8:28 and 8:20 with HR 161–167. Prescription was 9:40–10:00, HR ≤150. Fourth straight post-Philly run over the easy rule.**
 <!-- strava_id: 21201954646 -->
 - **Prescribed:** Easy 4 mi at 9:40–10:00, HR ≤150 + calf raises 2 × 15 (make it 3 if legs still heavy)
