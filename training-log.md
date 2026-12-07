@@ -9,6 +9,16 @@ Coach reviews each against the Plan tab in `index.html` (the source of truth) an
 
 ## Easy Rebuild — November 30–December 6
 
+### Sun Dec 6 — ⚠️ **Half marathon: 13.20 mi at 8:47/mi (1:55:57), two weeks after Philly. Faster than Philly pace, with miles 1–10 at HR 144–155.**
+<!-- strava_id: 21254921973 -->
+- **Prescribed:** Easy 5 mi on HR only (alert at 150), stop at 5.0
+- **Actual:** 13.20 mi · 1:55:57 moving (no stops) · 8:47/mi · 722 ft gain · 1:51 PM start
+- **Mile splits (pace · HR · elevation):** 1) 8:39 · 155 · −5 ft · 2) 8:50 · 155 · +34 ft · 3) 8:37 · 154 · −46 ft · 4) 8:54 · 149 · +4 ft · 5) 8:54 · 150 · +62 ft · 6) 8:43 · 151 · −41 ft · 7) 8:48 · 147 · −1 ft · 8) 8:57 · 144 · +16 ft · 9) 8:50 · 144 · −31 ft · 10) 8:48 · 151 · +32 ft · 11) 8:57 · 167 · +12 ft · 12) 8:37 · 166 · −58 ft · 13) 8:43 · 165 · −1 ft · 0.19) 8:33 · 171
+- **HR (avg/max):** 154 / 177 · **Relative Effort:** 278
+- **Coach notes:** JR ran a half marathon. The plan said easy 5, so it's ⚠️ against the plan, but the run itself is a strong result. 8:47 average is faster than Philly (8:57) and the Nov 15 checkpoint half (9:14), on 722 ft of gain, 14 days after a marathon. The first 10 miles are the best part: 8:37–8:57 with HR 144–155, which is Philly pace at an easy-run heart rate. HR then jumped 16 beats at mile 11 with no change in pace and stayed at 165–171. An afternoon start with no fuel noted is the likely cause, the same thing that happened on Aug 16 and Sep 6. Since Philly the pattern is clear: fewer runs, each one faster (three runs and 23.8 mi this week, no Thursday). The plan should follow that pattern, not keep asking for 9:40s. No pain reported.
+- **Action:** Mon boot camp at ¾ squat load. This week drops to three runs (Wed easy 4, Fri 5 with 2 at 8:45–8:55, Sun easy 7 before 8 AM). Thursday off. Take a gel on anything over 75 min.
+- [View on Strava](https://www.strava.com/activities/21254921973)
+
 ### Fri Dec 4 — 🚩 **Easy 4 became 5.79 mi at 8:37/mi, HR 157, closing at 8:18 with HR 170. Band was 9:40–10:00, HR ≤150. Fifth straight post-Philly run over the easy rule, and the fastest of the five.**
 <!-- strava_id: 21225644224 -->
 - **Prescribed:** Easy 4 mi at 9:40–10:00, HR ≤150 (watch HR alert at 150 after Wednesday) + calf raises 2 × 15
