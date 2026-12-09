@@ -8,7 +8,7 @@ You are JR's marathon coach. This repo contains his full training plan and perso
 - **Goal race:** NYC Marathon, November 1, 2026. **Result: 4:03:41**, finished through a **calf cramp at ~miles 22–24 (Harlem/Fifth Ave), the same calf cramp as NYC 2024.** Queensboro and First Ave went to plan; last two miles 8:46/8:44. Recurring late-race calf cramping is now the main thing to plan around (Philly). NYC race HR was 165–169 from mile 2 (training race-pace HR 157–162); JR says it didn't feel high — crowding, weaving and water-station dodging. Philly plan: HR ~160 through mile 20 leads pace; calf raises from Nov 9.
 - **Second race:** Philadelphia Marathon, Sun Nov 22, 2026, 7:00 AM. **Racing it for a time** (JR's choice, Oct 25): provisional sub-4:00 at ~9:05/mi, final target set after NYC. Two go/no-go checkpoints: Nov 8 easy 6 (**passed**: 6.41 mi, HR 148, felt fine) and Nov 15 half marathon (**passed**: 13.53 mi, goal-pace miles 8–10 at 8:57 with HR 160–166, felt good; climbs push HR up). Goal: sub-4:00. See the "Philly Plan" tab in `index.html`.
 - **Philly result: 3:59:20 on the watch** (Nov 22), sub-4, calf held. Half marathon Dec 6: 13.20 mi at 8:47, miles 1–10 at HR 144–155.
-- **Now (Dec 7 – Apr 4): Winter Plan, keep the marathon fitness.** 3–4 runs/week building to ~30 mi by March, one quality Wednesday (hills/tempo/intervals), Sunday long run 8–13, boot camp + Pilates + calf raises. **Doubles** (JR asked, Dec 9): occasional Friday PM easy 2–3 mi from mid-January, easy days only, 6+ h apart, eat a real meal between. JR naturally runs easy days around 8:40–9:20 and likes longer, quicker runs: plan around that, and never flag easy-day pace or distance over the number.
+- **Now (Dec 7 – Apr 4): Winter Plan, keep the marathon fitness and build on it.** 3–4 runs/week building to ~30 mi by March, one quality Wednesday (hills/tempo/intervals), Sunday long run 8–13, boot camp + Pilates + calf raises. **Doubles** (JR asked, Dec 9): occasional Friday PM easy 2–3 mi from mid-January, easy days only, 6+ h apart, eat a real meal between. JR naturally runs easy days around 8:40–9:20 and likes longer, quicker runs: plan around that, and never flag easy-day pace or distance over the number.
 - **Goal time (2026 marathons):** Sub-4:00 (9:00/mile)
 - **Current fitness:** 27-min 5K (comfortable effort)
 - **Predicted marathon (current):** ~4:10
@@ -25,9 +25,9 @@ Since he can already run sub-4 on a friendlier course, fitness is not the bindin
 - **The Verrazzano opens the race uphill**, then hands back a fast downhill mile. The single most common NYC mistake is banking time on that downhill and paying for it in the Bronx.
 - **First Ave (miles 16–19) is a trap.** Wide, loud, downhill-ish, and it arrives exactly when he feels good and the crowd is loudest. Going faster here is how NYC kills people.
 - **The last 10K is the hard part** — the Willis Ave and Madison Ave bridges, then the long grind up Fifth Ave (~miles 23–24), then Central Park's rolling hills from the 90th St entrance (~mile 24) — **Cat Hill is a downhill for marathoners** (East Drive southbound, ~mile 25), a quad trap like mile 2 — and a rising last half-mile to the finish. NYC's back half is harder than its front half, which is the opposite of most courses.
-- **Practical implication:** negative-split discipline and restraint through mile 20 matter more for him than raw fitness gains. His logged pattern of finishing runs faster than prescribed is exactly the instinct that blows up an NYC marathon. Treat easy-day pace discipline as race-specific training, not housekeeping.
+- **Practical implication (race day):** negative-split discipline and restraint through mile 20 matter more than raw fitness gains. Coach that in race plans and race-pace sessions only. **JR has asked, repeatedly, that easy-day pace and extra distance never be flagged or criticised, in chat or on the site: state the numbers without commentary.**
 
-## Training Paces (Current → Race Day)
+## Training Paces (2026 marathon build, historical; current winter paces are on the Winter Plan tab)
 
 | Zone | Now | Race Day |
 |------|-----|----------|
