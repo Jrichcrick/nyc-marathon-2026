@@ -7,6 +7,19 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ---
 
+## Winter Wk 1 — December 7–13
+
+### Wed Dec 9 — ✅ **Easy 3.53 mi at 8:58/mi, HR 153.**
+<!-- strava_id: 21291492944 -->
+- **Prescribed:** Easy 4 mi + calf raises 2 × 15
+- **Actual:** 3.53 mi · 31:41 moving (35:05 elapsed, ~3½ min stopped) · 8:58/mi · 36 ft gain · 9:24 AM start · ASICS Novablast 4 (everyday pair)
+- **Mile splits (pace · HR):** 1) 8:16 · 135 · 2) 8:51 · 152 · 3) 8:41 · 160 · 0.69) 8:37 · 163
+- **HR (avg/max):** 153 / 171 · **Relative Effort:** 71
+- **Coach notes:** First run of the winter plan, three days after the half.
+- [View on Strava](https://www.strava.com/activities/21291492944)
+
+---
+
 ## Easy Rebuild — November 30–December 6
 
 ### Sun Dec 6 — ⭐ **Half marathon two weeks after Philly: 13.20 mi at 8:47/mi (1:55:57), miles 1–10 at HR 144–155.**
