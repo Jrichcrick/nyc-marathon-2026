@@ -9,6 +9,8 @@ You are JR's marathon coach. This repo contains his full training plan and perso
 - **Second race:** Philadelphia Marathon, Sun Nov 22, 2026, 7:00 AM. **Racing it for a time** (JR's choice, Oct 25): provisional sub-4:00 at ~9:05/mi, final target set after NYC. Two go/no-go checkpoints: Nov 8 easy 6 (**passed**: 6.41 mi, HR 148, felt fine) and Nov 15 half marathon (**passed**: 13.53 mi, goal-pace miles 8–10 at 8:57 with HR 160–166, felt good; climbs push HR up). Goal: sub-4:00. See the "Philly Plan" tab in `index.html`.
 - **Philly result: 3:59:20 on the watch** (Nov 22), sub-4, calf held. Half marathon Dec 6: 13.20 mi at 8:47, miles 1–10 at HR 144–155.
 - **Now (Dec 7 – Apr 4): Winter Plan, keep the marathon fitness and build on it.** 3–4 runs/week building to ~30 mi by March, one quality Wednesday (hills/tempo/intervals), Sunday long run 8–13, boot camp + Pilates + calf raises. **Doubles** (JR asked, Dec 9): occasional Friday PM easy 2–3 mi from mid-January, easy days only, 6+ h apart, eat a real meal between. JR naturally runs easy days around 8:40–9:20 and likes longer, quicker runs: plan around that, and never flag easy-day pace or distance over the number.
+- **Away:** Long Island for work, all week **Mon Dec 14 – Sun Dec 20**. No Trader Joe's lists Dec 14 or Dec 19; the Sat Dec 12 list covers Sat–Sun only. Runs that week are from the hotel/wherever works.
+- **Trader Joe's lists:** JR shops Mon ~7:15 PM and Sat ~1 PM. Scheduled tasks post a list here covering only the meals until the next shop (to stop food spoiling).
 - **Goal time (2026 marathons):** Sub-4:00 (9:00/mile)
 - **Current fitness:** 27-min 5K (comfortable effort)
 - **Predicted marathon (current):** ~4:10
