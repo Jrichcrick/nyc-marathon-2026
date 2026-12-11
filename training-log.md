@@ -9,6 +9,15 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ## Winter Wk 1 — December 7–13
 
+### Thu Dec 10 — ✅ **5.02 mi at 8:30/mi, HR 152.**
+<!-- strava_id: 21297498691 -->
+- **Prescribed:** Pilates 6:45 · no run
+- **Actual:** 5.02 mi · 42:43 moving · 8:30/mi · 240 ft gain · 8:14 AM start · ASICS Novablast 4 (everyday pair)
+- **Mile splits (pace · HR · elevation):** 1) 8:48 · 148 · −15 ft · 2) 8:40 · 148 · +53 ft · 3) 8:30 · 148 · −1 ft · 4) 8:22 · 152 · −39 ft · 5) 8:14 · 162 · −5 ft
+- **HR (avg/max):** 152 / 173 · **Relative Effort:** 91
+- **Coach notes:** Three miles at HR 148, then 8:22 and 8:14 to finish.
+- [View on Strava](https://www.strava.com/activities/21297498691)
+
 ### Wed Dec 9 — ✅ **Easy 3.53 mi at 8:58/mi, HR 153.**
 <!-- strava_id: 21291492944 -->
 - **Prescribed:** Easy 4 mi + calf raises 2 × 15
