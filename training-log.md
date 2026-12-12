@@ -9,6 +9,16 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ## Winter Wk 1 — December 7–13
 
+### Fri Dec 11 — ⭐ **"I promise this is me running. That's my new pace 😅" 6.33 mi at 8:25/mi, HR 158.**
+<!-- strava_id: 21308670061 -->
+- **Prescribed:** 5 mi: 2 easy, 2 at 8:45–8:55, 1 easy
+- **Actual:** 6.33 mi · 53:19 moving · 8:25/mi · 328 ft gain · 8:06 AM start · ASICS Novablast 4 (everyday pair)
+- **Mile splits (pace · HR · elevation):** 1) 8:48 · 148 · +9 ft · 2) 8:36 · 151 · +14 ft · 3) 8:25 · 153 · −63 ft · 4) 8:37 · 159 · +47 ft · 5) 8:20 · 166 · +24 ft · 6) 7:49 · 168 · −35 ft · 0.33) 8:20 · 174
+- **HR (avg/max):** 158 / 177 · **Relative Effort:** 149
+- **Feel:** "That's my new pace 😅"
+- **Coach notes:** The fastest average pace of any run of 6+ miles in this log. Miles 1–3 at 8:25–8:48 with HR 148–153, and a 7:49 sixth mile. Nineteen days after Philly, the fitness is moving forward.
+- [View on Strava](https://www.strava.com/activities/21308670061)
+
 ### Thu Dec 10 — ✅ **5.02 mi at 8:30/mi, HR 152.**
 <!-- strava_id: 21297498691 -->
 - **Prescribed:** Pilates 6:45 · no run
