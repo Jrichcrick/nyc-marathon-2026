@@ -9,6 +9,16 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ## Winter Wk 1 — December 7–13
 
+### Sun Dec 13 — ⭐ **"Beautiful day. Too content. No rage fueled pace 🙃 Harlem Hill 3x 🤘" 15.18 mi at 9:19/mi, HR 153.**
+<!-- strava_id: 21335254607 -->
+- **Prescribed:** Easy 7, gel at mile 5
+- **Actual:** 15.18 mi · 2:21:20 moving (no stops) · 9:19/mi · 846 ft gain · 11:11 AM start · ASICS Novablast 4 (everyday pair)
+- **Mile splits (pace · HR · elevation):** 1) 9:09 · 146 · −12 ft · 2) 9:13 · 152 · +49 ft · 3) 8:56 · 149 · −68 ft · 4) 9:21 · 153 · +25 ft · 5) 9:37 · 153 · +54 ft · 6) 9:18 · 148 · −39 ft · 7) 9:20 · 151 · −10 ft · 8) 9:29 · 149 · +33 ft · 9) 9:04 · 156 · −35 ft · 10) 9:21 · 156 · +33 ft · 11) 9:19 · 150 · −81 ft · 12) 9:45 · 156 · +75 ft · 13) 9:35 · 157 · −17 ft · 14) 9:20 · 158 · −6 ft · 15) 9:06 · 160 · +7 ft · 0.18) 8:12 · 170
+- **HR (avg/max):** 153 / 175 · **Relative Effort:** 322
+- **Feel:** "Beautiful day. Too content."
+- **Coach notes:** Longest run since Philly and the longest training run since Oct 11 (18.16). Harlem Hill three times, and HR stayed 146–160 for all 15 miles, with no late climb like the afternoon half on Dec 6. That's an aerobic base in very good shape three weeks after a marathon.
+- [View on Strava](https://www.strava.com/activities/21335254607)
+
 ### Fri Dec 11 — ⭐ **"I promise this is me running. That's my new pace 😅" 6.33 mi at 8:25/mi, HR 158.**
 <!-- strava_id: 21308670061 -->
 - **Prescribed:** 5 mi: 2 easy, 2 at 8:45–8:55, 1 easy
