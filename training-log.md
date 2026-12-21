@@ -7,6 +7,25 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ---
 
+## Winter Wk 2 — December 14–20
+
+### Sun Dec 20 — ✅ **~9.5 mi: 7 at a moderate pace, 2.5 back easy.**
+- **Prescribed:** Easy 9, gel at mile 5
+- **Actual:** ~9.5 mi (self-reported; Strava data not in yet)
+- **Coach notes:** First run since the back tweak. The back held up, so running stays in the plan.
+
+### Sat Dec 19 — ✅ **Scotty's class: 1 h Stairmaster.**
+- **Prescribed:** Rest · travel home
+- **Coach notes:** Back tolerated an hour of climbing.
+
+### Mon Dec 14 — 🚩 **Back popped while lifting.**
+- **Prescribed:** Hotel gym strength, 20–25 min
+- **What happened:** Went too heavy too fast without warming up, probably on something already tight. Little training Tue–Fri.
+- **Plan:** No barbell work Dec 21–27 (no back squats, heavy deadlifts, swings or loaded sit-ups). Boot camp with bodyweight squats, split squats, glute bridges, bird dogs, dead bugs, side planks if pain-free. Daily 5-min back routine. Back under the bar only when all three are true: everyday movement is pain-free; bodyweight/goblet squats and light hinges are fine for 2–3 sessions; no extra stiffness the next morning. Then start at ~50% working weight, build over 2–3 weeks, and always warm up (5 min moving, bird dogs + bridges, an empty-bar set).
+- **See a doctor if:** pain radiates down a leg, numbness/tingling/weakness, or it's getting worse. Any bladder or bowel change means the ER.
+
+---
+
 ## Winter Wk 1 — December 7–13
 
 ### Sun Dec 13 — ⭐ **"Beautiful day. Too content. No rage fueled pace 🙃 Harlem Hill 3x 🤘" 15.18 mi at 9:19/mi, HR 153.**
