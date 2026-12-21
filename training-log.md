@@ -9,14 +9,21 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ## Winter Wk 2 — December 14–20
 
-### Sun Dec 20 — ✅ **"In recovery 😅 happy to be out" 9.61 mi at 9:15/mi, back home after the Melville week.**
-<!-- strava_id: 21414622055;21414842961 -->
+### Sun Dec 20 (2) — ✅ **"Had to get home" 2.59 mi at 9:30/mi, HR 134.**
+<!-- strava_id: 21414842961 -->
+- **Actual:** 2.59 mi · 24:38 moving · 9:30/mi · 125 ft gain · 4:49 PM start
+- **Mile splits (pace · HR):** 1) 9:49 · 133 · 2) 9:18 · 133 · 0.59) 9:20 · 135
+- **HR (avg/max):** 134 / 139 · **Relative Effort:** 19
+- [View on Strava](https://www.strava.com/activities/21414842961)
+
+### Sun Dec 20 (1) — ✅ **"In recovery 😅 happy to be out" 7.02 mi at 9:10/mi, HR 152.**
+<!-- strava_id: 21414622055 -->
 - **Prescribed:** Easy 9, gel at mile 5
-- **Actual:** 9.61 mi · 1:28:58 moving · 9:15/mi · 361 ft gain · 3:36 PM start · ASICS Novablast 4 (everyday pair). One run saved as two Strava files 9 minutes apart (7.02 mi, then 2.59 mi "Had to get home")
-- **Mile splits (pace):** 1) 9:23 · 2) 9:37 · 3) 8:55 · 4) 8:58 · 5) 8:51 · 6) 8:59 · 7) 9:26 · then 9:49 · 9:18 · last 0.59 at 9:20
-- **HR (avg/max):** ~147 / 162 (the watch read a flat 154 for miles 4–7, so HR may have stuck) · **Relative Effort:** 147 (128 + 19)
+- **Actual:** 7.02 mi · 1:04:20 moving · 9:10/mi · 236 ft gain · 3:36 PM start · ASICS Novablast 4 (everyday pair)
+- **Mile splits (pace · HR):** 1) 9:23 · 139 · 2) 9:37 · 153 · 3) 8:55 · 154 · 4) 8:58 · 154 · 5) 8:51 · 154 · 6) 8:59 · 154 · 7) 9:26 · 154 (HR read a flat 154 from mile 3, so it may have stuck)
+- **HR (avg/max):** 152 / 162 · **Relative Effort:** 128
 - **Feel:** "In recovery 😅 happy to be out"
-- **Coach notes:** Back running after the work week away; the long run of the week done.
+- **Coach notes:** Back running after the week away, with a back injury (Dec 21).
 - [View on Strava](https://www.strava.com/activities/21414622055)
 
 ---
