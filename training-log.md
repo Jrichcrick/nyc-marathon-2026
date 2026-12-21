@@ -7,6 +7,20 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ---
 
+## Winter Wk 2 — December 14–20
+
+### Sun Dec 20 — ✅ **"In recovery 😅 happy to be out" 9.61 mi at 9:15/mi, back home after the Melville week.**
+<!-- strava_id: 21414622055;21414842961 -->
+- **Prescribed:** Easy 9, gel at mile 5
+- **Actual:** 9.61 mi · 1:28:58 moving · 9:15/mi · 361 ft gain · 3:36 PM start · ASICS Novablast 4 (everyday pair). One run saved as two Strava files 9 minutes apart (7.02 mi, then 2.59 mi "Had to get home")
+- **Mile splits (pace):** 1) 9:23 · 2) 9:37 · 3) 8:55 · 4) 8:58 · 5) 8:51 · 6) 8:59 · 7) 9:26 · then 9:49 · 9:18 · last 0.59 at 9:20
+- **HR (avg/max):** ~147 / 162 (the watch read a flat 154 for miles 4–7, so HR may have stuck) · **Relative Effort:** 147 (128 + 19)
+- **Feel:** "In recovery 😅 happy to be out"
+- **Coach notes:** Back running after the work week away; the long run of the week done.
+- [View on Strava](https://www.strava.com/activities/21414622055)
+
+---
+
 ## Winter Wk 1 — December 7–13
 
 ### Sun Dec 13 — ⭐ **"Beautiful day. Too content. No rage fueled pace 🙃 Harlem Hill 3x 🤘" 15.18 mi at 9:19/mi, HR 153.**
