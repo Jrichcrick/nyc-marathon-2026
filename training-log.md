@@ -9,6 +9,16 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ## Winter Wk 3 — December 21–27
 
+### Wed Dec 23 — ✅ **"Harlem hill success" 6.45 mi at 9:27/mi, HR 147.**
+<!-- strava_id: 21442945508 -->
+- **Prescribed:** Easy 4–5 + 4 × 20 s strides (only if the back feels OK)
+- **Actual:** 6.45 mi · 1:00:58 moving · 9:27/mi · 299 ft gain · 6:49 AM start · ASICS Novablast 4 (everyday pair)
+- **Mile splits (pace · HR · elevation):** 1) 9:31 · 139 · −1 ft · 2) 9:34 · 147 · +22 ft · 3) 9:12 · 147 · −43 ft · 4) 9:43 · 145 · +7 ft · 5) 9:33 · 149 · +66 ft · 6) 9:23 · 152 · −43 ft · 0.45) 8:57 · 148
+- **HR (avg/max):** 147 / 161 · **Relative Effort:** 108
+- **Feel:** back "still kind of tight", maybe hyper-aware of it
+- **Coach notes:** Harlem Hill at mile 5 with HR 149. Back tight but no sharp pain reported.
+- [View on Strava](https://www.strava.com/activities/21442945508)
+
 ### Tue Dec 22 — ✅ **Easy 3.69 mi at 9:08/mi, HR 142.**
 <!-- strava_id: 21436402302 -->
 - **Prescribed:** Rest · teach Pilates
