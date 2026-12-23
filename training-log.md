@@ -7,6 +7,19 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ---
 
+## Winter Wk 3 — December 21–27
+
+### Tue Dec 22 — ✅ **Easy 3.69 mi at 9:08/mi, HR 142.**
+<!-- strava_id: 21436402302 -->
+- **Prescribed:** Rest · teach Pilates
+- **Actual:** 3.69 mi · 33:42 moving · 9:08/mi · 171 ft gain · 3:20 PM start · ASICS Novablast 4 (everyday pair)
+- **Mile splits (pace · HR):** 1) 9:08 · 143 · 2) 9:16 · 143 · 3) 9:09 · 140 · 0.68) 8:59 · 141
+- **HR (avg/max):** 142 / 151 · **Relative Effort:** 51
+- **Coach notes:** First run since the back injury was reported. HR stayed 140–143 the whole way.
+- [View on Strava](https://www.strava.com/activities/21436402302)
+
+---
+
 ## Winter Wk 2 — December 14–20
 
 ### Sun Dec 20 (2) — ✅ **"Had to get home" 2.59 mi at 9:30/mi, HR 134.**
