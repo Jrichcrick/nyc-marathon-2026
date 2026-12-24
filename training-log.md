@@ -9,6 +9,16 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ## Winter Wk 3 — December 21–27
 
+### Thu Dec 24 — ✅ **6.54 mi at 9:28/mi, HR 160. Felt very hard.**
+<!-- strava_id: 21458330826 -->
+- **Prescribed:** Pilates 6:45 · optional easy 3
+- **Actual:** 6.54 mi · 1:01:54 moving · 9:28/mi · 335 ft gain · 2:17 PM start · warm and raining · ASICS Novablast 4 (everyday pair)
+- **Mile splits (pace · HR):** 1) 9:28 · 148 · 2) 9:29 · 161 · 3) 9:06 · 163 · 4) 9:22 · 164 · 5) 9:42 · 164 · 6) 9:33 · 163 · 0.54) 9:44 · 160
+- **HR (avg/max):** 160 / 175 · **Relative Effort:** 190
+- **Feel:** "heart rate super high my entire run, felt very, very hard"; rain, warm; 5 mg melatonin the night before, slept a lot; maybe cycle-related. Back fine.
+- **Coach notes:** Same pace as Wednesday's 6.45 (9:27) but HR 13 beats higher (160 vs 147). Likely a stack: third run in three days, a 2 PM start in warm, humid rain (afternoon runs have run hot before: Dec 6, Aug 16, Sep 6), and possibly cycle phase, which can lift heart rate and body temperature. Christmas Day is rest; check resting HR in the morning.
+- [View on Strava](https://www.strava.com/activities/21458330826)
+
 ### Wed Dec 23 — ✅ **"Harlem hill success" 6.45 mi at 9:27/mi, HR 147.**
 <!-- strava_id: 21442945508 -->
 - **Prescribed:** Easy 4–5 + 4 × 20 s strides (only if the back feels OK)
