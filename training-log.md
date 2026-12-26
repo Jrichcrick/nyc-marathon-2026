@@ -9,6 +9,15 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ## Winter Wk 3 — December 21–27
 
+### Fri Dec 25 — ⭐ **"Merry Christmas! 🎄🎁🎅" 9.29 mi at 8:57/mi, HR 146.**
+<!-- strava_id: 21466119904 -->
+- **Prescribed:** Christmas · rest
+- **Actual:** 9.29 mi · 1:23:14 moving · 8:57/mi · 486 ft gain · 12:31 PM start · ASICS Novablast 4 (everyday pair)
+- **Mile splits (pace · HR):** 1) 8:35 · 151 · 2) 8:54 · 159 · 3) 8:42 · 156 · 4) 8:57 · 152 · 5) 9:08 · 145 · 6) 9:25 · 143 · 7) 8:54 · 142 · 8) 8:51 · 141 · 9) 9:10 · 130 · 0.29) 9:03 · 130 (HR read a flat 130 at the end, so it may have dropped out)
+- **HR (avg/max):** 146 / 168 · **Relative Effort:** 133
+- **Coach notes:** The day after the run that felt so hard: faster (8:57 vs 9:28) at 14 beats lower average HR (146 vs 160), with HR drifting down, not up, through the run. Thursday looks like a one-off.
+- [View on Strava](https://www.strava.com/activities/21466119904)
+
 ### Thu Dec 24 — ✅ **6.54 mi at 9:28/mi, HR 160. Felt very hard.**
 <!-- strava_id: 21458330826 -->
 - **Prescribed:** Pilates 6:45 · optional easy 3
