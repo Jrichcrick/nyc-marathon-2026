@@ -9,6 +9,15 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ## Winter Wk 3 — December 21–27
 
+### Sun Dec 27 — ⭐ **13.70 mi at 9:42/mi, HR 143: the lowest average HR of any 13+ mile run in this log.**
+<!-- strava_id: 21490895394 -->
+- **Prescribed:** Easy 8, gel at mile 5
+- **Actual:** 13.70 mi · 2:12:55 moving (no stops) · 9:42/mi · 801 ft gain · 3:17 PM start · ASICS Novablast 4 (everyday pair)
+- **Mile splits (pace · HR · elevation):** 1) 9:17 · 140 · −11 ft · 2) 9:41 · 143 · +46 ft · 3) 9:29 · 140 · −56 ft · 4) 9:35 · 145 · +8 ft · 5) 9:32 · 144 · +3 ft · 6) 9:56 · 145 · +41 ft · 7) 9:50 · 144 · −41 ft · 8) 9:56 · 144 · +3 ft · 9) 9:55 · 145 · +20 ft · 10) 9:50 · 139 · +16 ft · 11) 9:22 · 142 · −82 ft · 12) 10:21 · 139 · +75 ft · 13) 9:27 · 148 · −12 ft · 0.70) 9:41 · 153
+- **HR (avg/max):** 143 / 161 · **Relative Effort:** 212
+- **Coach notes:** HR stayed 139–148 for 13 miles over 800 ft of climbing. The previous lowest for a 13+ mile run was 148 (Sep 20). The aerobic base is in great shape.
+- [View on Strava](https://www.strava.com/activities/21490895394)
+
 ### Fri Dec 25 — ⭐ **"Merry Christmas! 🎄🎁🎅" 9.29 mi at 8:57/mi, HR 146.**
 <!-- strava_id: 21466119904 -->
 - **Prescribed:** Christmas · rest
