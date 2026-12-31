@@ -7,6 +7,19 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ---
 
+## Winter Wk 4 — December 28 – January 3
+
+### Wed Dec 30 — ✅ **6.53 mi at 8:49/mi, HR 164.**
+<!-- strava_id: 21524375696 -->
+- **Prescribed:** Easy 5 + 4 × 20 s strides + calf raises
+- **Actual:** 6.53 mi · 57:36 moving · 8:49/mi · 371 ft gain · 10:49 AM start · ASICS Novablast 4 (everyday pair)
+- **Mile splits (pace · HR):** 1) 8:29 · 147 · 2) 9:00 · 167 · 3) 8:51 · 162 · 4) 8:53 · 167 · 5) 8:54 · 169 · 6) 8:50 · 167 · 0.53) 8:47 · 171
+- **HR (avg/max):** 164 / 178 · **Relative Effort:** 196
+- **Coach notes:** HR ran high from mile 2, the second time in a week (Dec 24: 160). Christmas Day ran 8:57 at 146, so 164 at 8:49 is higher than this pace usually costs. Worth asking how it felt, checking resting HR, and making sure the week's eating keeps up with a 39.7-mile week just gone.
+- [View on Strava](https://www.strava.com/activities/21524375696)
+
+---
+
 ## Winter Wk 3 — December 21–27
 
 ### Sun Dec 27 — ⭐ **13.70 mi at 9:42/mi, HR 143: the lowest average HR of any 13+ mile run in this log.**
