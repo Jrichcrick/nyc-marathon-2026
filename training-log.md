@@ -9,6 +9,15 @@ Each run is logged against the plan in `index.html` (the source of truth).
 
 ## Winter Wk 4 — December 28 – January 3
 
+### Thu Dec 31 — ✅ **"Was trying for lucky 7s for 2027" 7.78 mi at 9:06/mi, HR 160.**
+<!-- strava_id: 21535904306 -->
+- **Prescribed:** Pilates 6:45 · no run
+- **Actual:** 7.78 mi · 1:10:48 moving · 9:06/mi · 407 ft gain · 9:11 AM start · ASICS Novablast 4 (everyday pair)
+- **Mile splits (pace · HR):** 1) 9:12 · 145 · 2) 9:18 · 157 · 3) 8:58 · 153 · 4) 9:25 · 160 · 5) 9:17 · 164 · 6) 8:49 · 164 · 7) 9:02 · 166 · 0.78) 8:45 · 169
+- **HR (avg/max):** 160 / 175 · **Relative Effort:** 211
+- **Coach notes:** 7.78 miles to close out 2026. HR averaged 160 and climbed through the run; that's the third run in eight days at 160+ (Dec 24: 160, Dec 30: 164), against 143–146 on Dec 25 and Dec 27. Worth a lighter few days, resting HR checks, and plenty of food.
+- [View on Strava](https://www.strava.com/activities/21535904306)
+
 ### Wed Dec 30 — ✅ **6.53 mi at 8:49/mi, HR 164.**
 <!-- strava_id: 21524375696 -->
 - **Prescribed:** Easy 5 + 4 × 20 s strides + calf raises
